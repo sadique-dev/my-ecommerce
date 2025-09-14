@@ -7,6 +7,7 @@ import authRoutes from "./routes/authRoute.js";
 
 //configure env
 dotenv.config();
+console.log("Mongo URI from env:", process.env.MONGO_URI);
 
 //databse config
 connectDB();
